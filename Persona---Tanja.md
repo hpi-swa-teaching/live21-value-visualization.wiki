@@ -1,0 +1,5 @@
+To develop tools for people it is important to know what problems those people actually have. A tool commonly used to achieve that is the "persona" from design thinking. It helps focusing on the real needs and also to empathize with potential users.
+
+The persona defined for this project is Tanja. They are a software engineer working with Squeak/Smalltalk. Their goal is to explain code to others but also better debug their own code. Therefore she needs to have insights of various types of objects, including (but not limited to) primitives like numbers, simple objects with a state, and containers that can also be nested. They are interested in seeing trends and outliers within data while still seeing the code context from which the data arose. Also these trends and outliers should be visible within a run or over multiple runs of the same code.
+
+[[/images/persona-tanja.jpg | alt="photo of a whiteboard, where a persona is modeled" height=200px]]
