@@ -4,4 +4,4 @@
 
 **Idea**: Use two overlapping line charts to allow Tanja themselves to see whether a correlation exists or not
 
-[[/images/sketches/correlations_as_sparklines.jpg | alt=two overlapping line charts]]
+[[/images/sketches/correlations_as_line_charts.jpg | alt=two overlapping line charts]]
