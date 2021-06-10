@@ -1,1 +1,1 @@
-This page is a collection of different ideas for visualizations with the given limitations of the project. Each Sketch gets explained, but is still very rough.
+This page is a collection of different (unrefined) ideas for visualizations with the given limitations of the project.
