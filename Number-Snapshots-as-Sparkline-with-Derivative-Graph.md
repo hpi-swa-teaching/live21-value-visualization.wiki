@@ -1,6 +1,6 @@
 **Answered Question**: How can we help [Tanja](https://github.com/hpi-swa-teaching/live21-value-visualization/wiki/Persona) to see trends in numbers?
 
-**Input**: An array of numbers
+**Input**: An collection of numbers
 
 **Idea**: Show the numbers as a sparkline and also the derivative function to better see trends
 
