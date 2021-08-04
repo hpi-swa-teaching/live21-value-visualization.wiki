@@ -1,6 +1,10 @@
 ## Abstract
 Watches are containers, containing one visualization at a time, which can be chosen at run-time. They are designed to work together with the watches from the [Sandblocks project](https://github.com/tom95/sandblocks). As such, they get the values reported via ```reportValue:``` and pass them to their visualization.
 
+## Screenshots
+
+[[/images/watches.png | alt=screenshot of five RVVWatches within a SystemBrowser]]
+
 ## Setup
 1. Follow the installation guide from the [README](https://github.com/hpi-swa-teaching/live21-value-visualization#readme)
 2. In a workspace run ```SBWatch watchViewClass: RVVWatch```
