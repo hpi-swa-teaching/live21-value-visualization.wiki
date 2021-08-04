@@ -1,4 +1,5 @@
 * [Home](https://github.com/hpi-swa-teaching/live21-value-visualization/wiki)
+* [Abstract](https://github.com/hpi-swa-teaching/live21-value-visualization/wiki/Abstract)
 * Entry points
    * [On the RVVCorrelationDisplay](https://github.com/hpi-swa-teaching/live21-value-visualization/wiki/RVVCorrelationDisplay)
    * [On the RVVWatch](https://github.com/hpi-swa-teaching/live21-value-visualization/wiki/RVVWatch)
